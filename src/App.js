@@ -5,7 +5,7 @@ import Counter from './Counter';
 import FilteredList from './FilteredList';
 
 const produce = [
-    { name: "Apple", type: "Fruit" },
+    { name: "Apple", type: "fruit" },
     { name: "Banana", type: "Fruit" },
     { name: "Carrot", type: "Vegetable" },
     { name: "Broccoli", type: "Vegetable" },
